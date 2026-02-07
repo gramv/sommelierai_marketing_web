@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <title>SommelierAI | AI for Liquor Stores &amp; Restaurants</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AI for liquor stores and restaurants. Never miss a phone order. Help every customer find what they need. English & Spanish. Join the beta." />
+    <meta name="keywords" content="liquor store AI, restaurant AI, phone ordering AI, AI sommelier, table ordering, kitchen display system, voice assistant" />
+    <meta name="author" content="SommelierAI" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SommelierAI - AI for Liquor Stores & Restaurants" />
+    <meta property="og:description" content="Never miss a phone order. Help every customer. AI that works with your inventory. Join the beta." />
+    <meta property="og:image" content="/images/hero/hero-main.jpg" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SommelierAI - AI for Liquor Stores & Restaurants" />
+    <meta name="twitter:description" content="Never miss a phone order. Help every customer. AI that works with your inventory. Join the beta." />
+    <meta name="twitter:image" content="/images/hero/hero-main.jpg" />
+    <!-- Google Fonts - Fraunces & Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Analytics - only loads if env vars are set -->
+    <script>
+      (function() {
+        var endpoint = '%VITE_ANALYTICS_ENDPOINT%';
+        var websiteId = '%VITE_ANALYTICS_WEBSITE_ID%';
+        if (endpoint && endpoint !== '%' + 'VITE_ANALYTICS_ENDPOINT' + '%' && 
+            websiteId && websiteId !== '%' + 'VITE_ANALYTICS_WEBSITE_ID' + '%') {
+          var s = document.createElement('script');
+          s.defer = true;
+          s.src = endpoint + '/umami';
+          s.setAttribute('data-website-id', websiteId);
+          document.body.appendChild(s);
+        }
+      })();
+    </script>
+  </body>
+
+</html>

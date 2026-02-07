@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763012333235,
+      "tag": "0000_conscious_moonstone",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763012386767,
+      "tag": "0001_quiet_orphan",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1763327289627,
+      "tag": "0002_pretty_kang",
+      "breakpoints": true
+    }
+  ]
+}
